@@ -1,0 +1,2 @@
+model,sarcasm_accuracy,sarcasm_f1_macro
+logreg,0.5533736329012194,0.5524373129955932

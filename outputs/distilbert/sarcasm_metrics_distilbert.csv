@@ -1,0 +1,2 @@
+model,sarcasm_accuracy,sarcasm_f1_macro
+distilbert,0.5968063174813935,0.5961220406670588

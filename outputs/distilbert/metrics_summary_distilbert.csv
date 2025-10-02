@@ -1,0 +1,2 @@
+model,accuracy,f1_macro,f1_negative,f1_positive
+distilbert,0.95178,0.9517764829817462,0.9513646541464104,0.9521883118170821

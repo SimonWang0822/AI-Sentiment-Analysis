@@ -1,0 +1,2 @@
+model,sarcasm_accuracy,sarcasm_f1_macro
+lstm,0.5051539187253223,0.4829473367025978
